@@ -10,7 +10,7 @@
 
 コード
 
-https://github.com/vipzero/haikei-server/blob/main/src/makeSearchWord.ts
+https://github.com/vipzero/haikei-server/blob/main/src/utils/makeSearchWord.ts
 
 ## 画像選択
 imagemin などで Optimize 後のメタデータで  
@@ -18,5 +18,4 @@ imagemin などで Optimize 後のメタデータで
 
 コード
 
-https://github.com/vipzero/haikei-server/blob/main/src/imageIo/uploadManage.ts#L39
-
+https://github.com/vipzero/haikei-server/blob/main/src/imageIo/uploadManage.ts
